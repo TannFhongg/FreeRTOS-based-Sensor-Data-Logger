@@ -1,0 +1,74 @@
+# ESP-IDF build output
+build/
+sdkconfig
+sdkconfig.old
+*.pyc
+
+# Dependencies
+dependencies.lock
+managed_components/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# SD card data files (if testing locally)
+*.csv
+*.bin
+*.dat
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+
+# Compiled Object files
+*.o
+*.obj
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Bootloader and partition files (generated)
+bootloader/
+partition_table/
